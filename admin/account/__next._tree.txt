@@ -1,0 +1,10 @@
+:HL["/sprkl-demo/_next/static/chunks/2ly2hn312uvrj.css","style"]
+:HL["/sprkl-demo/_next/static/chunks/2wxtidza1m04u.css","style"]
+:HL["/sprkl-demo/_next/static/chunks/3z2wd-uxnguy5.css","style"]
+:HL["/sprkl-demo/_next/static/chunks/3_m93yoed92fb.css","style"]
+:HL["/sprkl-demo/_next/static/media/bodoni_moda_latin-s.p.3-s2heuu4w584.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/sprkl-demo/_next/static/media/jost_latin-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"account","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"admin","h":64,"c":"$Q2"}]]
+0:{"b":"dEToGQA7DM7MslH3pJCQe","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

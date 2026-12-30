@@ -1,5 +1,5 @@
 :HL["/sprkl-demo/_next/static/chunks/2ly2hn312uvrj.css","style"]
-:HL["/sprkl-demo/_next/static/chunks/0d86-o7mbaq89.css","style"]
+:HL["/sprkl-demo/_next/static/chunks/3z2wd-uxnguy5.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"vrirmSxAgjvQIrKsKciJE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"dEToGQA7DM7MslH3pJCQe","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
