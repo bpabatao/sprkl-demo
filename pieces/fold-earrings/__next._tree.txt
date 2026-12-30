@@ -1,0 +1,10 @@
+:HL["/sprkl-demo/_next/static/chunks/2ly2hn312uvrj.css","style"]
+:HL["/sprkl-demo/_next/static/chunks/0d86-o7mbaq89.css","style"]
+:HL["/sprkl-demo/_next/static/media/bodoni_moda_latin-s.p.3-s2heuu4w584.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/sprkl-demo/_next/static/media/jost_latin-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/sprkl-demo/_next/static/chunks/1cfubz4c5g_wk.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"fold-earrings","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"pieces","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":96,"c":"$Q2"}]]
+0:{"b":"vrirmSxAgjvQIrKsKciJE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
