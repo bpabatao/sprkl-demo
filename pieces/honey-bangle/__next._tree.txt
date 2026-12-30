@@ -1,5 +1,5 @@
 :HL["/sprkl-demo/_next/static/chunks/2y2w6w5yizkwp.css","style"]
-:HL["/sprkl-demo/_next/static/chunks/3wm2kj8x64gq7.css","style"]
+:HL["/sprkl-demo/_next/static/chunks/2fqdawcozwz10.css","style"]
 :HL["/sprkl-demo/_next/static/media/jost_latin-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/sprkl-demo/_next/static/media/libre_caslon_display_latin-s.p.1sk091212cwhe.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/sprkl-demo/_next/static/chunks/287ic3o4-tmcz.css","style"]
@@ -8,4 +8,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"honey-bangle","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pieces","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":64,"c":"$Q2"}]]
-0:{"b":"Acf-GV_wDH6Rax5fWs_8W","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"s8PJXmA5u3mVPWhbYY1ND","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
