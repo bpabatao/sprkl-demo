@@ -1,9 +1,9 @@
 :HL["/sprkl-demo/_next/static/chunks/2y2w6w5yizkwp.css","style"]
-:HL["/sprkl-demo/_next/static/chunks/3c6sc19agjz9c.css","style"]
+:HL["/sprkl-demo/_next/static/chunks/0bh-rwpsrmk0j.css","style"]
 :HL["/sprkl-demo/_next/static/media/jost_latin-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/sprkl-demo/_next/static/media/libre_caslon_display_latin-s.p.1sk091212cwhe.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/sprkl-demo/_next/static/chunks/2p8mou3-6vja-.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"privacy","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","h":64,"c":"$Q2"}]]
-0:{"b":"vpRHuxMJCItR3cVaIqdUU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"eA-Z9daXWnW1D3-vyl-ec","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
